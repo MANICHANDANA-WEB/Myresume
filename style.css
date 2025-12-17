@@ -1,0 +1,114 @@
+<style>
+        {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+
+            margin: 0;
+            padding: 10px;
+            background: #f2f2f2;
+
+        }
+
+        .resume {
+            max-width: 210mm;
+            margin: auto;
+            padding: 20mm;
+            border: 1px solid black;
+            background: white;
+            box-sizing: border-box;
+        }
+
+        h2 {
+            margin-bottom: 5px;
+        }
+
+        h3 {
+            margin: 20px 0 10px;
+            color: #333;
+        }
+
+        p
+        li {
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        hr {
+            margin: 20px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+        table th,
+        table td {
+            border: 1px solid #999;
+            padding: 10px;
+            text-align: center;
+        }
+
+        table th {
+            background-color: #f0f0f0;
+        }
+
+        footer {
+            text-align: center;
+            color: gray;
+            font-size: 13px;
+            margin-top: 30px;
+        }
+
+        a {
+            color: blue;
+            text-decoration: none;
+        }
+
+
+        @media (max-width: 768px) {
+            .resume {
+                max-width: 100%;
+                padding: 15px;
+                border: none;
+            }
+
+            table,
+            thead,
+            tbody,
+            th,
+            td,
+            tr {
+                font-size: 13px;
+            }
+
+            h2 {
+                font-size: 20px;
+            }
+
+            h3 {
+                font-size: 16px;
+            }
+        }
+
+        @media (max-width: 480px) {
+
+            p,
+            li {
+                font-size: 13px;
+            }
+
+            table th,
+            table td {
+                padding: 6px;
+            }
+        }
+    </style>
